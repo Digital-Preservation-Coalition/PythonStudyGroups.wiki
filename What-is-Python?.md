@@ -1,5 +1,3 @@
-# What is Python?
-
 Python is a high-level, general purpose programming language, designed to be easy to read, learn and apply to a variety of contexts and applications. A key feature of Python is its use of English syntax and whitespace indentation to structure the code: an increase comes after certain statements, and a decrease indicates the end of the current block. Thus, a program's visual structure represents its semantic structure. Python is also interpreter-based, which allows for code to be immediately run and tested in a compiler - a feature that is especially useful for beginners who can immediately see the outcomes of their code.
 
 Another key feature of Python is that it is module-based: rather than building all of its functionality into its core, Python was designed to be highly extensible via modules or libraries (1). This allows it to remain simple in design while building complexity and extensibility through incorporating additional code libraries.These features allow Python to be used for a variety of programming applications while also being easy to learn and implement.
