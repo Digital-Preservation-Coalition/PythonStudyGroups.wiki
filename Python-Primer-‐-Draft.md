@@ -18,7 +18,7 @@ Although it was developed over 30 years ago, Python continues to grow in popular
 Reasons why Python is useful to Digital Preservation (DP):
 
 * Easy to use/ adopt / low cost 
-* * Python has low barriers to entry for getting started with some basic programming skills. This can be useful for communities not native to working with programming languages. In addition, it can be a low cost alternative for institutions to consider, in lieu of paying for software that could accomplish the same tasks. Staff can develop these skills over time as well as build their own code libraries that are easy to update and customise for different purposes. Python is an option to troubleshoot and develop solutions to routine DP tasks and activities.
+  * Python has low barriers to entry for getting started with some basic programming skills. This can be useful for communities not native to working with programming languages. In addition, it can be a low cost alternative for institutions to consider, in lieu of paying for software that could accomplish the same tasks. Staff can develop these skills over time as well as build their own code libraries that are easy to update and customise for different purposes. Python is an option to troubleshoot and develop solutions to routine DP tasks and activities.
 * Data analysis 
 * * It can analyse large data sets very quickly and carry out repetitive tasks.
 * * This is useful for working with large amounts of datasets and files in digital preservation that may require data parsing actions such as: batch renaming, moving, identifying, validation, transformation etc.
