@@ -12,3 +12,6 @@
   * Top free editors/IDEs for Python: IDLE, [PyCharm](https://www.jetbrains.com/pycharm/), [Visual Studio Code](https://code.visualstudio.com/docs/python/python-tutorial), Jupyter, Sublime Text Editor.
      * [Get Started Tutorial for Python in Visual Studio Code](https://code.visualstudio.com/docs/python/python-tutorial)
         * This is an example of a tutorial for getting started with Python using a specific IDE. 
+
+
+[Everything You Need to Dive Into Python Programming | by Martin Andersson Aaberge | Towards Data Science](https://towardsdatascience.com/everything-you-need-to-get-started-with-python-programming-4a37a46e427b). Accessed 2023-06-28
