@@ -4,6 +4,7 @@ This wiki contains useful information for getting started with Python, as well a
 
 ## Using GitHub
 - [GitHub Getting Started Resources](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/GitHub-Getting-Started-Resources)
+- [Forking a GitHub Repository](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/Forking-on-GitHub)
 
 ## Python Primer
 An introduction to starting out with Python.
