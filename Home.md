@@ -19,5 +19,5 @@ An introduction to starting out with Python.
 10. [Basic Python Syntax](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/Basic-Python-Syntax)
 11. [Additional Resources](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/Basic-Python-Syntax)
 
-Related Skills and Formats
+## Related Skills and Formats
 - [Command Line Resources](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/Command-Line-Resources)
