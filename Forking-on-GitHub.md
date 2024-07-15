@@ -1,0 +1,2 @@
+- [Why do we fork on GitHub?](https://www.youtube.com/watch?v=VbfvQzCoiQc) (video - 3.5mins)
+- [GitHub Resources - Forking a Repository](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo)
