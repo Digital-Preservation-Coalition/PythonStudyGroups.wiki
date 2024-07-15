@@ -2,7 +2,8 @@ Welcome to the DPC/BCC Python Study Groups wiki!
 
 This wiki contains useful information for getting started with Python, as well as additional content on related skills. See the list below or the menu to the left for what is available.
 
-## Getting Started with GitHub
+## Using GitHub
+- [GitHub Getting Started Resources](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/GitHub-Getting-Started-Resources)
 
 ## Python Primer
 An introduction to starting out with Python.
