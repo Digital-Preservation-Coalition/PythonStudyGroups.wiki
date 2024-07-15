@@ -22,3 +22,4 @@ An introduction to starting out with Python.
 
 ## Related Skills and Formats
 - [Command Line Resources](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/Command-Line-Resources)
+- [JSON Resources](https://github.com/Digital-Preservation-Coalition/PythonStudyGroups/wiki/JSON-Resources)
